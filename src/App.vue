@@ -1,7 +1,7 @@
 <template>
   <div id="app">
     <MainScreen/>
-    <!-- <SectionsPage />
+    <!-- <SectionsPage/>
     <HunterShopPage/> -->
   </div>
 </template>
